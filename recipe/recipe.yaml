@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: aiosmtplib
-  version: "5.1.5"
+  version: "6.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 56e9c6d225d5e7c90f0e0627893c9088e32c5fdcdbbd97b9bfd2c9a6b10de123
+  sha256: 0ccbc41b9628fec217b621a6d30650288bec05c53aedd1cd9f3d0d3afe27469c
 
 build:
   number: 0
